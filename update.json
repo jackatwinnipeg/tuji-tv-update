@@ -1,0 +1,10 @@
+{
+  "versionCode": 29,
+  "versionName": "1.0.6",
+  "notes": "· 打开应用时自动检查新版本，有更新会弹框，确认后自动下载安装\n· 搜索时先问上次最快的片源，坏掉的源排到最后，不再拖慢搜索\n· 搜索顺手记录每个片源的通断和速度，源管理里不用测活也能看到\n· 片源清单同时同步自己仓库里的 sources.json\n· 「我的」里新增「检查更新」",
+  "sha256": "b20c47c73e5358efef9e50410803ae93bc2c9825fdd2c5e2beb9cf848c8d4655",
+  "apk": [
+    "https://github.com/jackatwinnipeg/tuji-tv-update/releases/download/v1.0.6/tuji-tv-1.0.6.apk",
+    "https://ghproxy.net/https://github.com/jackatwinnipeg/tuji-tv-update/releases/download/v1.0.6/tuji-tv-1.0.6.apk"
+  ]
+}
