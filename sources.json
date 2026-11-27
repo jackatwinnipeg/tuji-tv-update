@@ -1,0 +1,8 @@
+{
+  "name": "兔叽爱追剧 自己的片源",
+  "sources": [],
+  "liveSources": [
+    { "name": "iptv-org 香港", "url": "https://iptv-org.github.io/iptv/countries/hk.m3u" },
+    { "name": "iptv-org 台湾", "url": "https://iptv-org.github.io/iptv/countries/tw.m3u" }
+  ]
+}
